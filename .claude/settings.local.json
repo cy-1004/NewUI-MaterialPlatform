@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl:*)",
+      "Bash(netstat -ano)",
+      "Bash(./.venv/Scripts/python.exe -c \"from services.textgen import generate_narration; print\\('import OK'\\); from core.graph import build_graph; from core.state import make_initial_state; from tools.copy_parser import parse_copy_to_json; print\\('TextGeneration deep import OK'\\)\")",
+      "Bash(./.venv/Scripts/python.exe -c ':*)",
+      "Bash(./.venv/Scripts/python.exe:*)",
+      "Bash(pnpm tsc *)",
+      "Bash(npx tsc *)",
+      "Bash(python -c \"import py_compile; py_compile.compile\\('routers/tiktok.py', doraise=True\\)\")",
+      "WebSearch",
+      "Bash(pnpm add *)",
+      "Bash(python *)",
+      "Bash(pnpm dev *)",
+      "mcp__chrome-devtools__navigate_page",
+      "mcp__chrome-devtools__take_screenshot",
+      "Bash(.venv/Scripts/python.exe -c ' *)",
+      "Bash(.venv/Scripts/uvicorn.exe main:app --reload --port 8000 --host 0.0.0.0)",
+      "mcp__chrome-devtools__take_snapshot",
+      "mcp__chrome-devtools__fill",
+      "Bash(py *)",
+      "mcp__chrome-devtools__evaluate_script",
+      "Bash(pnpm build *)"
+    ]
+  },
+  "enabledMcpjsonServers": [
+    "chrome-devtools",
+    "paper"
+  ]
+}
